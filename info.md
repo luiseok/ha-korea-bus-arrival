@@ -37,6 +37,12 @@
 ### Version 1.3.2
 - Add the missing headers to the request
 
+### Version 1.3.3
+- Declare the Beautiful Soup dependency to fix config flow import failures.
+- Use Python's built-in asyncio timeout to avoid the missing async_timeout dependency.
+- Fix options flow initialization on recent Home Assistant versions.
+- Restart Home Assistant after updating to clear cached import failures.
+
 {% endif %}
 
 ## Configuration
